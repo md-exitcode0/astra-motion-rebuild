@@ -1,0 +1,146 @@
+[
+  {
+    "take": "wait",
+    "start": 4,
+    "end": 14,
+    "words": "Wait!",
+    "voice": {
+      "af_heart": 0.65,
+      "af_bella": 0.35
+    },
+    "speed": 1.43,
+    "rms": -21.3
+  },
+  {
+    "take": "hear",
+    "start": 61,
+    "end": 117,
+    "words": "Did you hear the audio news from Google?",
+    "voice": {
+      "af_heart": 0.65,
+      "af_bella": 0.35
+    },
+    "speed": 1.05473,
+    "rms": -22.4
+  },
+  {
+    "take": "models",
+    "start": 133,
+    "end": 227,
+    "words": "We recently launched two new text to speech models.",
+    "voice": {
+      "af_heart": 0.65,
+      "af_bella": 0.35
+    },
+    "speed": 0.84574,
+    "rms": -22.6
+  },
+  {
+    "take": "action",
+    "start": 238,
+    "end": 272,
+    "words": "Let's hear them in action.",
+    "voice": {
+      "af_heart": 0.65,
+      "af_bella": 0.35
+    },
+    "speed": 1.1,
+    "rms": -22.3
+  },
+  {
+    "take": "voice",
+    "start": 296,
+    "end": 397,
+    "words": "Just describe the voice you want to generate, and our models do the work.",
+    "voice": {
+      "af_heart": 0.65,
+      "af_bella": 0.35
+    },
+    "speed": 1.16,
+    "rms": -23.1
+  },
+  {
+    "take": "first",
+    "start": 455,
+    "end": 502,
+    "words": "Well, this could get interesting.",
+    "voice": {
+      "am_fenrir": 0.75,
+      "am_michael": 0.25
+    },
+    "speed": 0.78866,
+    "rms": -25.5
+  },
+  {
+    "take": "second",
+    "start": 517,
+    "end": 568,
+    "words": "Well, this could get interesting.",
+    "voice": {
+      "am_onyx": 0.69,
+      "am_echo": 0.31
+    },
+    "speed": 1.06,
+    "rms": -22.5
+  },
+  {
+    "take": "third",
+    "start": 584,
+    "end": 658,
+    "words": "Well... this could get interesting.",
+    "voice": {
+      "bf_emma": 0.72,
+      "af_kore": 0.28
+    },
+    "speed": 0.76,
+    "rms": -20.8
+  },
+  {
+    "take": "relaxed",
+    "start": 661,
+    "end": 707,
+    "words": "I stepped into the living room.",
+    "voice": {
+      "bm_fable": 0.57,
+      "am_puck": 0.43
+    },
+    "speed": 1.04,
+    "rms": -22.4
+  },
+  {
+    "take": "composed",
+    "start": 724,
+    "end": 836,
+    "words": "Sunlight filled the space with a warm, brilliant glow.",
+    "voice": {
+      "am_michael": 0.76,
+      "am_onyx": 0.24
+    },
+    "speed": 0.77275,
+    "rms": -20.9
+  },
+  {
+    "take": "create",
+    "start": 838,
+    "end": 890,
+    "words": "You can also create a voice",
+    "voice": {
+      "af_heart": 0.65,
+      "af_bella": 0.35
+    },
+    "speed": 0.86415,
+    "rms": -23.2
+  },
+  {
+    "take": "from",
+    "start": 896,
+    "end": 912,
+    "words": "from your",
+    "voice": {
+      "af_heart": 0.65,
+      "af_bella": 0.35
+    },
+    "speed": 1.03,
+    "rms": -23.7
+  }
+]

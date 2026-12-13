@@ -1,0 +1,98 @@
+[
+  {
+    "take": "wait",
+    "start": 4,
+    "end": 14.0,
+    "source": "Kokoro",
+    "script": "Wait!",
+    "gain_dbfs": -21.28
+  },
+  {
+    "take": "hear",
+    "start": 61,
+    "end": 117.0,
+    "source": "Kokoro",
+    "script": "Did you hear the audio news from Google?",
+    "gain_dbfs": -23.37
+  },
+  {
+    "take": "models",
+    "start": 133,
+    "end": 227.0,
+    "source": "Kokoro",
+    "script": "We recently launched two new text to speech models.",
+    "gain_dbfs": -22.17
+  },
+  {
+    "take": "action",
+    "start": 238,
+    "end": 272.0,
+    "source": "Kokoro",
+    "script": "Let's hear them in action.",
+    "gain_dbfs": -22.0
+  },
+  {
+    "take": "voice",
+    "start": 296,
+    "end": 397.0,
+    "source": "Kokoro",
+    "script": "Just describe the voice you want to generate, and our models do the work.",
+    "gain_dbfs": -24.29
+  },
+  {
+    "take": "first",
+    "start": 455,
+    "end": 502.4,
+    "source": "Aiden19",
+    "script": "Well, this could get interesting.",
+    "gain_dbfs": -24.55
+  },
+  {
+    "take": "second",
+    "start": 517,
+    "end": 568.0,
+    "source": "Kokoro",
+    "script": "Well, this could get interesting.",
+    "gain_dbfs": -20.56
+  },
+  {
+    "take": "third",
+    "start": 584,
+    "end": 658.0,
+    "source": "Kokoro",
+    "script": "Well... this could get interesting.",
+    "gain_dbfs": -19.51
+  },
+  {
+    "take": "relaxed",
+    "start": 661,
+    "end": 707.0,
+    "source": "Kokoro",
+    "script": "I stepped into the living room.",
+    "gain_dbfs": -22.45
+  },
+  {
+    "take": "composed",
+    "start": 724,
+    "end": 836.0,
+    "source": "Kokoro",
+    "script": "Sunlight filled the space with a warm, brilliant glow.",
+    "gain_dbfs": -20.01
+  },
+  {
+    "take": "create",
+    "start": 838,
+    "end": 890.0,
+    "source": "Kokoro",
+    "script": "You can also create a voice",
+    "gain_dbfs": -24.2
+  },
+  {
+    "take": "from",
+    "start": 896,
+    "end": 912.0,
+    "source": "Kokoro",
+    "script": "from your",
+    "gain_dbfs": -24.6
+  }
+]

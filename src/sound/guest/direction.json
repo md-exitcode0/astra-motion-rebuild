@@ -1,0 +1,12 @@
+{
+  "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+  "revision": "0c0e3051f131929182e2c023b9537f8b1c68adfe",
+  "model_page": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+  "runner": "qwen-tts==0.1.1, free Colab Tesla T4, text only; no uploaded voice, recording, still or project",
+  "settings": {"language": "English", "temperature": 0.73, "top_p": 0.91, "repetition_penalty": 1.07, "max_new_tokens": 100},
+  "takes": [
+    {"file": "Aiden19.flac", "role": "Option 1, selected", "seed": 19, "speaker": "Aiden", "text": "Well. This could get interesting.", "instruct": "Tone: dry and conspiratorial, American English, hint of wonder. Short low well, a brief pause, then speak the four remaining words immediately and naturally. Keep it intimate.", "sha256": "03b86d7b329cb774703abfb37f7527be9a7d1006de851e020cc7d5daad34bf7f"},
+    {"file": "Aiden83.flac", "role": "Alternate", "seed": 83, "speaker": "Aiden", "text": "Well, this could get interesting.", "instruct": "Broad resonant low voice, a subtle Texas inflection. Very quick and natural. Say it in one breath; take only two seconds.", "sha256": "fda3ebc3018be81d95b44971527908bfe651ce8e1c6b6e816dd3301d38fe23ea"},
+    {"file": "Serena53.flac", "role": "Alternate for Option 3", "seed": 53, "speaker": "Serena", "text": "Well, this could get interesting.", "instruct": "A wry and thoughtful young American woman. She has a husky natural low pitch, lightly smiling. A medium-fast pace. Say it like a quick aside to a very good friend.", "sha256": "ac7133cc9cf724475feb2f37442af29ba8b5d26cc7b7a542fbc744483ad502b3"}
+  ]
+}

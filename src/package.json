@@ -1,0 +1,8 @@
+{
+  "name": "markknd-private-motion-study",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Independent seekable four-panel motion study. Local review only.",
+  "engines": { "node": ">=22" },
+  "dependencies": { "@napi-rs/canvas": "1.2.1" }
+}
